@@ -1,0 +1,31 @@
+{
+  "source": "Office of Transport and Traffic Policy and Planning (OTP) — Namtang GTFS",
+  "source_url": "https://namtang-api.otp.go.th/download/namtang-gtfs.zip",
+  "retrieved_or_processed_at_utc": "2026-12-09T06:35:43.433163+00:00",
+  "raw_file": "data/external/raw/namtang-gtfs.zip",
+  "raw_file_sha256": "c09e1873ad3923a0e45e97b3a6dbf4f62cc8e5ae9f517c856a55c5b4d56b4ae5",
+  "zip_members": [
+    "agency.txt",
+    "stops.txt",
+    "routes.txt",
+    "trips.txt",
+    "stop_times.txt",
+    "calendar.txt",
+    "calendar_dates.txt",
+    "fare_attributes.txt",
+    "fare_rules.txt",
+    "shapes.txt",
+    "frequencies.txt",
+    "feed_info.txt"
+  ],
+  "gtfs_valid_stops": 17136,
+  "cameras": 100,
+  "cameras_with_stop_within_500m": 100,
+  "matched_camera_stop_pairs_within_1000m": 5020,
+  "method": "GTFS stops.txt; Haversine straight-line distance in meters",
+  "notes": [
+    "Static stop locations, not live vehicle positions or service frequencies.",
+    "Distance is straight-line proximity, not walking-network accessibility.",
+    "Current GTFS may not represent network conditions during August 2026 CCTV captures."
+  ]
+}

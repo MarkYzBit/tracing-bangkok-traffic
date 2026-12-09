@@ -1,0 +1,79 @@
+{
+  "source_name": "Bangkok Metropolitan Administration GIS: BMA_district",
+  "collection_method": "ArcGIS REST API (parameterized requests)",
+  "source_count_contribution": 1,
+  "layer_url": "https://bmagis.bangkok.go.th/arcgis/rest/services/Hosted/BMA_district/FeatureServer/0",
+  "query_url": "https://bmagis.bangkok.go.th/arcgis/rest/services/Hosted/BMA_district/FeatureServer/0/query",
+  "portal_item_url": "https://bmagis.bangkok.go.th/portal/sharing/rest/content/items/4eeac4ae0a3b4667863b6c51580b9cac",
+  "portal_item_title": "BMA_district",
+  "portal_item_modified_ms": 1658288892759,
+  "query_parameters": {
+    "where": "1=1",
+    "outFields": "fid,dcode,dname,dname_e,pcode,pname",
+    "returnGeometry": "true",
+    "outSR": 4326,
+    "f": "geojson"
+  },
+  "collected_at_utc": "2026-12-09T06:51:01.459067+00:00",
+  "districts": 50,
+  "cameras": 100,
+  "camera_matches": 100,
+  "previous_district_code_mismatches": 0,
+  "raw_api_requests": [
+    {
+      "requested_url": "https://bmagis.bangkok.go.th/arcgis/rest/services/Hosted/BMA_district/FeatureServer/0?f=json",
+      "parameters": {
+        "f": "json"
+      },
+      "retrieved_at_utc": "2026-12-09T06:50:55.071834+00:00",
+      "status_code": 200,
+      "response_bytes": 6169,
+      "sha256": "df855a0b4ee01d784e5014ae3eacea43c7a48cdb7427149ae1baed8f5648949c",
+      "saved_as": "data/external/raw/bma_api/api_layer_metadata.json"
+    },
+    {
+      "requested_url": "https://bmagis.bangkok.go.th/portal/sharing/rest/content/items/4eeac4ae0a3b4667863b6c51580b9cac?f=json",
+      "parameters": {
+        "f": "json"
+      },
+      "retrieved_at_utc": "2026-12-09T06:50:55.227006+00:00",
+      "status_code": 200,
+      "response_bytes": 1175,
+      "sha256": "2f46d268704121791f9b093b4b1108462894fe8fa2a5bad1ace236bce3d41e08",
+      "saved_as": "data/external/raw/bma_api/api_item_metadata.json"
+    },
+    {
+      "requested_url": "https://bmagis.bangkok.go.th/arcgis/rest/services/Hosted/BMA_district/FeatureServer/0/query?where=1%3D1&returnCountOnly=true&f=json",
+      "parameters": {
+        "where": "1=1",
+        "returnCountOnly": "true",
+        "f": "json"
+      },
+      "retrieved_at_utc": "2026-12-09T06:50:56.612164+00:00",
+      "status_code": 200,
+      "response_bytes": 12,
+      "sha256": "4bb1c5565a7c3b37ff5b2fe88ab755ec966e906ebfb1983b2a9f2ac5836ca4f2",
+      "saved_as": "data/external/raw/bma_api/api_record_count.json"
+    },
+    {
+      "requested_url": "https://bmagis.bangkok.go.th/arcgis/rest/services/Hosted/BMA_district/FeatureServer/0/query?where=1%3D1&outFields=fid%2Cdcode%2Cdname%2Cdname_e%2Cpcode%2Cpname&returnGeometry=true&outSR=4326&f=geojson",
+      "parameters": {
+        "where": "1=1",
+        "outFields": "fid,dcode,dname,dname_e,pcode,pname",
+        "returnGeometry": "true",
+        "outSR": 4326,
+        "f": "geojson"
+      },
+      "retrieved_at_utc": "2026-12-09T06:51:01.244287+00:00",
+      "status_code": 200,
+      "response_bytes": 3240902,
+      "sha256": "b10b98e9381ae865663d9482579f7fdb18e5d1b4e0a0514b5606435698d2e1e1",
+      "saved_as": "data/external/raw/bma_api/api_districts_raw.geojson"
+    }
+  ],
+  "outputs": [
+    "data/processed/external/camera_districts.csv",
+    "data/external/raw/bangkok_districts.geojson"
+  ],
+  "boundary_effective_date": "Not established by API metadata"
+}

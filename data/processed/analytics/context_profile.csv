@@ -1,0 +1,5 @@
+﻿place_context,cameras,districts,mean_schools_500m,mean_higher_ed_500m,mean_retail_500m,median_transit_stops_500m,median_nearest_stop_m
+Mixed-use,36,12,2.08,0.58,2.81,16.0,36.2
+Education only,34,16,2.26,1.12,0.0,14.5,65.2
+No nearby POI,20,7,0.0,0.0,0.0,9.0,47.85
+Retail only,10,5,0.0,0.0,2.6,13.5,38.55

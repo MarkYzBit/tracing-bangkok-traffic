@@ -1,0 +1,71 @@
+
+# Python and local environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+.streamlit/secrets.toml
+.ipynb_checkpoints/
+.pytest_cache/
+app/_backups/
+
+# Models and experiment artifacts
+*.pt
+*.pth
+*.onnx
+*.ckpt
+runs/
+wandb/
+
+# Only deploy selected data files
+/data/*
+!/data/raw/
+!/data/external/
+!/data/processed/
+!/data/demo/
+
+# Raw dataset: exclude all CCTV images
+/data/raw/*
+!/data/raw/cctv_info.csv
+
+# Keep only required external source datasets
+/data/external/*
+!/data/external/raw/
+
+/data/external/raw/*
+!/data/external/raw/bangkok_districts.geojson
+!/data/external/raw/bangkok_pois.csv
+!/data/external/raw/namtang-gtfs.zip
+
+# Processed data
+/data/processed/*
+!/data/processed/cameras_clean.csv
+!/data/processed/external/
+!/data/processed/analytics/
+!/data/processed/vehicle_detection_yolo26m/
+
+# Spatial context and collection reports
+/data/processed/external/*
+!/data/processed/external/camera_context.csv
+!/data/processed/external/camera_districts.csv
+!/data/processed/external/bma_api_collection_report.json
+!/data/processed/external/osm_poi_collection_report.json
+!/data/processed/external/namtang_collection_report.json
+
+# Analytics outputs
+/data/processed/analytics/*
+!/data/processed/analytics/image_activity.parquet
+!/data/processed/analytics/camera_hour_activity.csv
+!/data/processed/analytics/camera_activity_summary.csv
+!/data/processed/analytics/context_hourly_patterns.csv
+!/data/processed/analytics/district_hourly_patterns.csv
+!/data/processed/analytics/context_profile.csv
+!/data/processed/analytics/district_context.csv
+!/data/processed/analytics/traffic_analysis_quality.json
+
+# YOLO predictions; exclude checkpoints
+/data/processed/vehicle_detection_yolo26m/*
+!/data/processed/vehicle_detection_yolo26m/detections.parquet

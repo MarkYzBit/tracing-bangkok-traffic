@@ -1,0 +1,11 @@
+streamlit>=1.40,<2
+pandas>=2.2,<4
+numpy>=1.26,<3
+pyarrow>=15
+altair>=5,<7
+folium>=0.17,<1
+streamlit-folium>=0.24,<1
+shapely>=2,<3
+scipy>=1.13,<2
+Pillow>=10
+requests>=2.31

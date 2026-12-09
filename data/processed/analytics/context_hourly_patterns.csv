@@ -1,0 +1,129 @@
+﻿place_context,day_type,hour,mean_relative_activity,mean_visible_vehicles,cameras
+Education only,Weekday,6,49.124,6.065,34
+Education only,Weekday,7,50.036,6.224,34
+Education only,Weekday,8,54.236,7.365,34
+Education only,Weekday,9,53.267,7.116,34
+Education only,Weekday,10,51.616,6.674,34
+Education only,Weekday,11,52.977,7.054,34
+Education only,Weekday,12,52.549,6.936,34
+Education only,Weekday,13,52.499,6.935,34
+Education only,Weekday,14,52.779,7.058,34
+Education only,Weekday,15,55.359,7.613,34
+Education only,Weekday,16,58.75,8.362,34
+Education only,Weekday,17,59.984,8.676,34
+Education only,Weekday,18,50.418,6.427,34
+Education only,Weekday,19,41.54,4.259,34
+Education only,Weekday,20,37.517,3.246,34
+Education only,Weekday,21,35.3,2.664,32
+Education only,Weekend,6,36.794,2.954,34
+Education only,Weekend,7,40.669,3.896,34
+Education only,Weekend,8,45.291,5.11,34
+Education only,Weekend,9,48.291,5.863,34
+Education only,Weekend,10,51.357,6.686,34
+Education only,Weekend,11,51.81,6.748,34
+Education only,Weekend,12,53.198,7.08,34
+Education only,Weekend,13,51.869,6.761,34
+Education only,Weekend,14,52.079,6.846,34
+Education only,Weekend,15,46.934,5.583,34
+Education only,Weekend,16,49.495,6.213,34
+Education only,Weekend,17,48.456,5.993,34
+Education only,Weekend,18,42.169,4.414,34
+Education only,Weekend,19,36.548,2.995,34
+Education only,Weekend,20,36.48,2.981,34
+Education only,Weekend,21,36.602,3.261,23
+Mixed-use,Weekday,6,46.559,8.011,36
+Mixed-use,Weekday,7,43.994,7.27,36
+Mixed-use,Weekday,8,53.568,9.919,36
+Mixed-use,Weekday,9,52.527,9.482,36
+Mixed-use,Weekday,10,52.592,9.487,36
+Mixed-use,Weekday,11,54.558,9.954,36
+Mixed-use,Weekday,12,54.96,10.136,36
+Mixed-use,Weekday,13,54.853,10.06,36
+Mixed-use,Weekday,14,55.327,10.219,36
+Mixed-use,Weekday,15,56.76,10.589,36
+Mixed-use,Weekday,16,57.221,10.681,36
+Mixed-use,Weekday,17,58.142,10.962,36
+Mixed-use,Weekday,18,51.152,9.035,36
+Mixed-use,Weekday,19,41.706,6.435,36
+Mixed-use,Weekday,20,37.642,5.358,36
+Mixed-use,Weekday,21,38.052,5.506,34
+Mixed-use,Weekend,6,34.77,4.594,36
+Mixed-use,Weekend,7,39.618,5.953,36
+Mixed-use,Weekend,8,44.242,7.2,36
+Mixed-use,Weekend,9,49.569,8.569,36
+Mixed-use,Weekend,10,50.975,9.014,36
+Mixed-use,Weekend,11,53.684,9.77,36
+Mixed-use,Weekend,12,54.817,10.02,36
+Mixed-use,Weekend,13,52.647,9.458,36
+Mixed-use,Weekend,14,52.707,9.477,36
+Mixed-use,Weekend,15,47.034,8.002,36
+Mixed-use,Weekend,16,49.185,8.564,36
+Mixed-use,Weekend,17,47.862,8.241,36
+Mixed-use,Weekend,18,40.599,6.142,36
+Mixed-use,Weekend,19,35.414,4.674,36
+Mixed-use,Weekend,20,36.405,4.979,36
+Mixed-use,Weekend,21,34.987,4.6,25
+No nearby POI,Weekday,6,46.59,6.486,20
+No nearby POI,Weekday,7,47.797,6.726,20
+No nearby POI,Weekday,8,55.573,8.856,20
+No nearby POI,Weekday,9,53.424,8.401,20
+No nearby POI,Weekday,10,52.883,8.241,20
+No nearby POI,Weekday,11,55.051,8.759,20
+No nearby POI,Weekday,12,55.474,8.848,20
+No nearby POI,Weekday,13,54.447,8.582,20
+No nearby POI,Weekday,14,55.156,8.794,20
+No nearby POI,Weekday,15,56.516,9.103,20
+No nearby POI,Weekday,16,57.646,9.346,20
+No nearby POI,Weekday,17,57.539,9.337,20
+No nearby POI,Weekday,18,51.228,7.703,20
+No nearby POI,Weekday,19,39.563,4.728,20
+No nearby POI,Weekday,20,36.251,3.894,20
+No nearby POI,Weekday,21,36.107,4.044,19
+No nearby POI,Weekend,6,34.172,3.54,20
+No nearby POI,Weekend,7,38.633,4.617,20
+No nearby POI,Weekend,8,43.378,5.837,20
+No nearby POI,Weekend,9,50.046,7.59,20
+No nearby POI,Weekend,10,52.104,8.112,20
+No nearby POI,Weekend,11,53.613,8.379,20
+No nearby POI,Weekend,12,55.29,8.837,20
+No nearby POI,Weekend,13,54.428,8.629,20
+No nearby POI,Weekend,14,51.879,7.928,20
+No nearby POI,Weekend,15,47.564,6.783,20
+No nearby POI,Weekend,16,47.436,6.88,20
+No nearby POI,Weekend,17,47.238,6.779,20
+No nearby POI,Weekend,18,39.908,4.909,20
+No nearby POI,Weekend,19,34.128,3.402,20
+No nearby POI,Weekend,20,34.391,3.491,20
+No nearby POI,Weekend,21,35.831,3.667,15
+Retail only,Weekday,6,44.08,5.112,10
+Retail only,Weekday,7,46.118,5.729,10
+Retail only,Weekday,8,54.328,7.847,10
+Retail only,Weekday,9,52.861,7.288,10
+Retail only,Weekday,10,53.392,7.535,10
+Retail only,Weekday,11,54.0,7.658,10
+Retail only,Weekday,12,53.373,7.465,10
+Retail only,Weekday,13,56.117,8.181,10
+Retail only,Weekday,14,55.295,8.021,10
+Retail only,Weekday,15,55.898,8.197,10
+Retail only,Weekday,16,55.078,7.839,10
+Retail only,Weekday,17,54.542,7.631,10
+Retail only,Weekday,18,52.963,7.251,10
+Retail only,Weekday,19,43.378,4.807,10
+Retail only,Weekday,20,41.53,4.373,10
+Retail only,Weekday,21,38.801,3.808,10
+Retail only,Weekend,6,35.47,2.868,10
+Retail only,Weekend,7,39.887,4.093,10
+Retail only,Weekend,8,42.454,4.725,10
+Retail only,Weekend,9,46.564,5.745,10
+Retail only,Weekend,10,48.976,6.267,10
+Retail only,Weekend,11,52.949,7.407,10
+Retail only,Weekend,12,56.273,8.308,10
+Retail only,Weekend,13,50.489,6.75,10
+Retail only,Weekend,14,50.922,7.017,10
+Retail only,Weekend,15,47.521,6.017,10
+Retail only,Weekend,16,47.594,5.997,10
+Retail only,Weekend,17,49.492,6.35,10
+Retail only,Weekend,18,42.46,4.595,10
+Retail only,Weekend,19,38.106,3.55,10
+Retail only,Weekend,20,39.814,3.8,10
+Retail only,Weekend,21,36.995,3.278,9

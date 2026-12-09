@@ -1,0 +1,57 @@
+{
+  "collection_run_utc": "2026-12-09T06:19:07.403036+00:00",
+  "source": "OpenStreetMap via Overpass API",
+  "source_url": "https://www.openstreetmap.org/",
+  "overpass_docs": "https://wiki.openstreetmap.org/wiki/Overpass_API",
+  "camera_count": 100,
+  "tile_count": 2,
+  "raw_api_elements_total_before_dedup": 843,
+  "named_pois_after_osm_id_dedup": 787,
+  "counts_by_category": {
+    "school": 452,
+    "mall": 194,
+    "university": 63,
+    "college": 49,
+    "department_store": 29
+  },
+  "output_csv": "data/external/raw/bangkok_pois.csv",
+  "tiles": [
+    {
+      "tile": 1,
+      "bbox_south_west_north_east": [
+        13.6847565,
+        100.3806971,
+        13.8374535,
+        100.5606971
+      ],
+      "query_path": "data/external/raw/osm_pois/queries/tile_001_0dcb8ca5a6ea.ql",
+      "raw_response_path": "data/external/raw/osm_pois/responses/tile_001_0dcb8ca5a6ea.json",
+      "endpoint": "https://overpass-api.de/api/interpreter",
+      "cached": false,
+      "osm_database_timestamp": "2026-12-09T06:16:51Z",
+      "response_elements": 618
+    },
+    {
+      "tile": 2,
+      "bbox_south_west_north_east": [
+        13.6847565,
+        100.5606971,
+        13.8374535,
+        100.6434629
+      ],
+      "query_path": "data/external/raw/osm_pois/queries/tile_002_760bcb95d92c.ql",
+      "raw_response_path": "data/external/raw/osm_pois/responses/tile_002_760bcb95d92c.json",
+      "endpoint": "https://overpass-api.de/api/interpreter",
+      "cached": false,
+      "osm_database_timestamp": "2026-12-09T06:17:49Z",
+      "response_elements": 225
+    }
+  ],
+  "limitations": [
+    "OSM is volunteered geographic data and may be incomplete.",
+    "Way and relation centers are bounding-box centers, not building entrances.",
+    "Different OSM IDs may represent the same physical institution.",
+    "POI proximity does not establish a causal relationship with congestion."
+  ],
+  "attribution": "© OpenStreetMap contributors, ODbL 1.0"
+}

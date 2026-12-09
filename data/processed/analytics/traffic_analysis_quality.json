@@ -1,0 +1,24 @@
+{
+  "generated_at_utc": "2026-12-09T08:58:15.573598+00:00",
+  "model": "yolo26m.pt",
+  "images": 61319,
+  "cameras": 100,
+  "districts": 19,
+  "camera_hour_rows": 10728,
+  "total_vehicle_detections_across_images": 456568,
+  "vehicle_classes": {
+    "car_count": 339103,
+    "motorcycle_count": 49309,
+    "bus_count": 16887,
+    "truck_count": 51269
+  },
+  "period_start": "2026-08-25 06:00:00",
+  "period_end": "2026-08-31 21:01:19",
+  "notes": [
+    "Repeated image detections are not unique vehicles or vehicles/hour.",
+    "Relative activity is a within-camera standardized visible count, not congestion or traffic speed.",
+    "View angles, occlusion, and model misclassification affect counts.",
+    "Nearby POIs and transit availability indicate associations, not causality.",
+    "External data collection dates may differ from CCTV observations."
+  ]
+}
