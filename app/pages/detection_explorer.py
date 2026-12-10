@@ -474,7 +474,10 @@ def render():
 
     scope = f"{camera}|{date}|{hour}"
 
-    if st.session_state.get("explorer_scope") != scope:
+    if (
+        st.session_state.get("explorer_scope") != scope
+        or "explorer_frame" not in st.session_state
+    ):
         st.session_state["explorer_scope"] = scope
         st.session_state["explorer_frame"] = 1
 
